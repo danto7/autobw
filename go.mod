@@ -9,6 +9,6 @@ require (
 )
 
 require (
-	github.com/go-errors/errors v1.5.1
+	github.com/go-errors/errors v1.5.3
 	golang.org/x/sys v0.33.0 // indirect
 )
